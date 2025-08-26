@@ -2,7 +2,7 @@
   /* FONT */
   font-family: var(--font-buttons), sans-serif;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
   text-transform: uppercase;
   /* SIZE */
@@ -13,7 +13,6 @@
   border: none;
   box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.39);
   transition: 200ms ease-out;
-  border-radius: 20px;
 }
 
 .btn:hover {

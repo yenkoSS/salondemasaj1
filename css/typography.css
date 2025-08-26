@@ -43,7 +43,7 @@ h2 {
   font-weight: 500;
   width: fit-content;
   text-align: center;
-  line-height: 5rem;
+  line-height: 3rem;
 }
 
 h2 span {
@@ -68,7 +68,7 @@ h2 span {
 @media screen and (min-width: 992px) {
   h2 {
     font-size: 24px;
-    line-height: 5rem;
+    line-height: 3rem;
   }
 
   h2 span {

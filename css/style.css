@@ -1,18 +1,18 @@
 /* ----- Variables ----- */
 
 :root {
-  --color-primary: #6f4e37;
-  --color-primary-light: #b09763;
-  --color-secondary: #659beb;
-  --color-secondary-light: #a1c2f3;
+  --color-primary: #b09763;
+  --color-primary-light: #dfd7c6;
+  --color-secondary: #879b90;
+  --color-secondary-light: #abbdb3;
   --color-secondary-ultra-light: #5096ff;
   --color-dark-grey: #333333;
   --color-light-grey: #3f3f3f;
   --color-ultra-light-grey: rgb(138, 138, 138);
-  --font-heading-primary: "Great Vibes";
-  --font-heading-secondary: "Montserrat";
-  --font-buttons: "Raleway";
-  --font-body: "Mulish";
+  --font-heading-primary: "Hurricane";
+  --font-heading-secondary: "Poppins";
+  --font-buttons: "Poppins";
+  --font-body: "Poppins";
 }
 
 /* ----- Global CSS ----- */

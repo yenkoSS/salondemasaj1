@@ -46,7 +46,7 @@
 .icon-whyus {
   width: 100px;
   height: auto;
-  fill: var(--color-primary);
+  fill: var(--color-secondary);
 }
 
 .icon-services {
@@ -61,7 +61,7 @@
   width: 50px;
   min-height: 50px;
   height: auto;
-  fill: var(--color-primary-light);
+  fill: var(--color-primary);
 }
 
 .icon-social-footer {
